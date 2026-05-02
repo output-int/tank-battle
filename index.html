@@ -611,7 +611,7 @@ function playerHit() {
     // Respawn player at center bottom
     setTimeout(() => {
       if (game.running && !game.over) {
-        game.player = createTank(9 * TILE, 17 * TILE, DIR.UP, true);
+        game.player = createTank(3 * TILE, 18 * TILE, DIR.UP, true);
         game.player.alive = true;
       }
     }, 800);
@@ -629,7 +629,7 @@ function nextLevel() {
   game.spawnCooldown = 60;
   game.grid = createLevelMap(game.level);
   game.baseAlive = true;
-  game.player = createTank(9 * TILE, 17 * TILE, DIR.UP, true);
+  game.player = createTank(3 * TILE, 18 * TILE, DIR.UP, true);
   updateUI();
 }
 
@@ -880,7 +880,7 @@ function gameLoop() {
 // ----- Init / Reset -----
 function initGame() {
   game.grid = createLevelMap(1);
-  game.player = createTank(9 * TILE, 17 * TILE, DIR.UP, true);
+  game.player = createTank(3 * TILE, 18 * TILE, DIR.UP, true);
   game.enemies = [];
   game.bullets = [];
   game.explosions = [];
